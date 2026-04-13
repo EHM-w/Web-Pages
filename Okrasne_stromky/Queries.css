@@ -1,0 +1,213 @@
+/* HEADER */
+nav ul li a 
+{
+    font-size: clamp(18px, 2vw, 38px);
+    margin: clamp(14px, 2vw, 48px);
+}
+/* 720 */
+
+.tlacitka
+{
+    gap: clamp(50px, 2vw, 200px);
+}
+
+@media only screen and (max-width: 1443px)
+{
+.tlacitka
+    {
+        
+        position: absolute;
+        top: 70%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+}
+
+/* MENU LOGO NA MOBIL */
+@media only screen and (max-width: 750px)
+{
+.menu_img
+{
+    float: right;
+    width: 50px;
+    position: absolute;
+    top: 15px;
+    right: 40px;
+    display: block;
+    z-index: 2;
+}
+
+.kontakt_img
+{
+    display: block;
+}
+
+.logo_zah_mob
+{
+    display: block;
+}
+
+nav ul li
+{
+    display: block;
+    margin: 0 0 20px 70px;
+}
+
+nav ul li a
+{
+    font-size: 22px;
+}
+
+nav ul
+    {
+        margin-top: 80px;
+        width: 100%;
+        height: 350px;
+        position: fixed;
+        background-color: rgba(0,0,0,0.7);
+        display: none;
+    }
+
+.menu_pas
+{
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    height: 80px;
+}
+
+.logo_zah
+{
+    display: none;
+}
+}
+
+/* HEADER */
+
+/* BODY */
+
+h2
+{
+    font-size: clamp(30px, 3vw, 35px);
+}
+
+/* O NÁS */
+
+@media only screen and (max-width: 750px)
+{
+    .flex
+    {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .prvni_sloupec
+{
+    width: 100%;
+    text-align: center;
+    margin-bottom: 40px;
+    
+}
+
+.druhy_sloupec
+{
+    width: 100%;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.sekce_acer2
+{
+    width: 100%;
+}
+}
+
+.prvni_sloupec, .druhy_sloupec, .zaver_o_nas
+{
+    font-size: clamp(16px, 2vw, 24px);
+}
+
+.flex
+{
+    gap: clamp(20px, 2vw, 50px);
+}
+
+/* O NÁS */
+
+/* LISTNÁČE */
+@media only screen and (max-width: 950px)
+{
+    .sekce_tavolnik, .sekce_ptaci_zob, .sekce_orechoplodec, .sekce_skalnik, .sekce_tavola, .sekce_svida, .sekce_lipa_srdcita, .sekce_berberis, .sekce_vrba, .sekce_acer1
+{
+    width: 100%;
+}
+}
+
+.podtext, .info, .info_nemed, .vyska_leva, .vyska, .cena_leva, .cena, .info_img, .vyska_prava, .cena_prava
+{
+    font-size: clamp(14px, 1vw, 18px);
+}
+
+.jmeno
+{
+    font-size: clamp(28px, 2vw, 32px);
+}
+
+.lat_jmeno
+{
+    font-size: clamp(16px, 2vw, 25px);
+}
+
+.info
+{
+    /* margin-top: clamp(-180px, 30vw, -100px); */
+}
+
+/* LISTNÁČE */
+
+ /* JEHLIČNANY */
+
+/* JEHLIČNANY */
+
+ /* SAZENICE */
+
+@media only screen and (max-width: 750px)
+{
+    .sazenice_leva, .sazenice_prava
+    {
+        width: 100%;
+        height: auto;
+    }
+
+    .parametryVyskaCena
+    {
+        gap: auto;
+    }
+}
+/* SAZENICE */
+
+/* VŮNĚ */
+@media only screen and (max-width: 1330px)
+{
+    .vune_ctverec img
+    {
+        width: 35%;
+    }
+}
+
+
+/* VŮNĚ */
+
+/* FOTOGALERIE */
+@media (max-width: 750px) 
+{
+    .fotogalerie 
+    {
+        grid-template-columns: 1fr; /* jen 1 obrázek na řádek */
+    }
+
+    .rozsireny_text
+    {
+        grid-column: span 1; /* Mobil — stejně je jen jeden sloupec */
+    }
+}
+/* FOTOGALERIE */

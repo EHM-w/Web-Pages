@@ -1,0 +1,167 @@
+@media only screen and (max-width: 750px)
+{
+
+.main_zarovnani
+{
+    width: 100%;
+    margin: 0 auto;
+}
+
+.fotky_album
+{
+    display: block;
+
+}
+
+.fotky_album img
+{
+    width: 100%;
+    margin: 10px 0px;
+    padding: 5px;
+}
+}
+
+@media only screen and (max-width: 1160px)
+{
+
+.main_zarovnani
+{
+    width: 100%;
+    margin: 0 auto;
+}
+
+.recenze_text
+{
+    display: block;
+    width: 60%;
+    margin: 0 auto;
+    height: 100%;
+    /* transform: translate(15%, 0%); */
+}
+
+.recenze_text img
+{
+
+    width: 10%;
+
+}
+
+.recenze_text p:not(.jmeno)
+{
+    width: 80%;
+    margin: 100px 0px 40px 40px;
+}
+}
+
+
+
+@media only screen and (max-width: 800px)
+{
+.main_zarovnani
+{
+    width: 100%;
+    margin: 0 auto;
+}
+
+.recenze_text
+{
+    display: block;
+    width: 80%;
+    margin: 0 auto;
+    height: 100%;
+}
+
+.recenze_text img
+{
+
+    width: 15%;
+
+}
+
+.recenze_text p:not(.jmeno)
+{
+    width: 80%;
+    margin: 100px 0px 40px 40px;
+}   
+}
+
+/* @media only screen and (max-width: 780px)
+{
+    .button
+    {
+        display: inline-block;
+    }
+
+    .button_first
+    {
+        margin-left: 0;
+        width: 39%;
+    }
+
+    .button_second
+    {
+        width: 39%;
+    }
+} */
+
+@media only screen and (max-width: 780px)
+{
+    .button
+    {
+        display: block;
+    }
+
+    .button_first
+    {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .button_second
+    {
+        width: 100%;
+    }
+
+    .hamburger
+    {
+        width: 10%;
+    }
+}
+
+@media only screen and (max-width: 1440px)
+{
+    nav ul li
+    {
+        display: block;
+        margin: 10px;
+        margin-left: 10%;
+
+    }
+
+    nav ul
+    {
+        width: 100%;
+        height: 200px;
+        position: fixed;
+        background-color: rgba(0,0,0,0.8);
+        display: none;
+        
+    }
+
+    .mobile_nav_hamburger
+    {
+        width: 100%;
+        height: 200px;
+        position: fixed;
+        background-color: rgba(0,0,0,0.8);
+        display: none;
+    }
+
+    .hamburger
+    {
+        display: inline-block;
+        z-index: 5;
+        position: fixed;
+        right: 2%;
+    }
+}

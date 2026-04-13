@@ -1,0 +1,31 @@
+.rostlina {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* vše na střed */
+    width: 300px;        /* nebo podle potřeby */
+    text-align: center;
+    margin: 20px;
+}
+
+.rostlina img {
+    width: 80%;
+    border-radius: 15px;
+    box-shadow: 2px 3px 5px gray;
+    margin-bottom: 10px;
+}
+
+.rostlina h2 {
+    color: rgb(42, 214, 108);
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.rostlina .popis {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.rostlina .info p {
+    margin: 5px 0; /* menší mezery mezi řádky */
+    font-size: 18px;
+}

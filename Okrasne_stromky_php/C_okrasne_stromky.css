@@ -1,0 +1,911 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* ---------------------------- REUSABLE ---------------------------- */
+
+.zarovnani
+{
+   width: 70%;
+   margin: 0 auto; 
+}
+
+
+.empty_space_listnace, .empty_space_jehlicnany, .empty_space_sazenice, .empty_space_trvalky, .empty_space_vune, .empty_space_fotogalerie, .empty_space_kontakt
+{
+    height: 80px;
+}
+
+h2
+{
+    
+    font-family: Arial Rounded MT Bold, sans-serif;
+    font-size: 35px;
+    margin-bottom: 30px;
+    padding-top: 40px;
+    display: inline-block;
+    position: relative;
+
+}
+
+.bila
+{
+    color: white;
+}
+
+h2::after
+{
+    content: "";
+    display: block;
+    border-bottom: 3px solid rgb(42, 214, 108);
+    width: 125%;
+    margin: 0 auto;
+    padding-top: 6px;
+    position: relative;
+    left: -12.5%;
+}
+
+section, .container, .parent, .druhy_nadpis 
+{  /* použij třídu nebo element, který obaluje h2 */
+    text-align: center;
+}
+
+.jmeno
+{
+    text-align: center;
+    font-size: 32px;
+    font-family: sans-serif;
+    margin-bottom: 5px;
+    color: #23AD58;
+    padding-top: 10px;
+}
+
+.lat_jmeno
+{
+    color: rgb(42, 214, 108);
+    font-size: 25px;
+    font-family: sans-serif;
+    margin-top: 10px;
+    width: 50%;
+    text-align: center;
+}
+
+.podtext
+{
+    width: 50%;
+    text-align: center;
+    margin: 10px 0 10px 0;
+    font-size: 18px;
+} 
+
+
+.info
+{
+    width: 50%;
+    float: right;
+    text-align: center;
+    font-size: 18px;
+    margin-top: -120px;
+}
+
+.info p
+{
+    margin-bottom: 10px;
+}
+
+.info img
+{
+    width: 30px;
+}
+
+/* ---------------------------- REUSABLE ---------------------------- */
+
+
+/* ---------------------------- HEADER ---------------------------- */
+
+header
+{
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(obrazky/Na_pozadi.png) no-repeat center center;
+    background-size: cover;
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+nav
+{
+    width: 100%;
+    position: fixed;
+    z-index: 2;
+}
+
+nav ul
+{
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    height: 80px;
+    /* border-bottom: 3px solid rgba(0, 0, 0, 0.6); */
+    z-index: 1;
+    align-items: center;
+    justify-content: center;
+    top:  0;
+    bottom:  0;
+    left: 0;
+    right: 0;
+    display: flex;
+}
+
+nav ul li
+{
+    display: inline-block;
+}
+
+nav ul li a
+{
+    text-decoration: none;
+    color: white;
+    margin: 0px 48px;
+    font-size: 30px;
+    /* font-family: 'Poppins', sans-serif; */
+    font-family: sans-serif;
+    z-index: 2;
+    font-weight: bold;
+}
+
+nav ul li a:link,
+nav ul li a:visited
+{
+    padding-bottom: 3px;
+    border-bottom: 2px solid  transparent;
+}
+
+nav ul li a:active,
+nav ul li a:hover
+{
+
+    transition: border-bottom 1.5s;
+    border-bottom: 2px solid  rgb(42, 214, 108);
+}
+
+.menu_img
+{
+    float: right;
+    width: 50px;
+    position: absolute;
+    top: 15px;
+    right: 40px;
+    display: none;
+}
+
+.kontakt_img
+{
+    width: 50px;
+    position: absolute;
+    top: 15px;
+    right: 100px;
+    display: none;
+}
+
+.logo_zah
+{
+    width: 15%;
+    display: block;
+    position: absolute;
+    top: 14%;
+    left: 10%;
+}
+
+.logo_zah_mob
+{
+    width: 50px;
+    position: absolute;
+    top: 15px;
+    left: 50px;
+    display: none;
+}
+
+.prvni_nadpis
+{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+.prvni_nadpis h1
+{
+    text-align: center;
+    color: white;
+    /* color: #23AD58; */
+    font-size: 70px;
+    font-family: Arial Rounded MT Bold, sans-serif;
+    /* NÁPAD => POD NADPISEM BY BYLY JEŠTĚ DVĚ TLAČÍTKA - JEDNO PRO ÚVOD A DRUHÝ PRO O NÁS */
+    z-index: 1;
+}
+
+.tlacitka
+{
+    
+    position: absolute;
+    top: 65%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.prvni_tlacitko
+{
+    color: white;
+    border: 2px solid #23AD58;
+    display: inline-block;
+    border-radius: 30px;
+    padding: 15px 40px;
+    font-size: 20px;
+    text-decoration: none;
+    font-family: Arial Rounded MT Bold, sans-serif;
+}
+
+.druhe_tlacitko
+{
+    color: white;
+    border: 2px solid #23AD58;
+    display: inline-block;
+    border-radius: 30px;
+    padding: 15px 40px;
+    font-size: 20px;
+    text-decoration: none;
+    font-family: Arial Rounded MT Bold, sans-serif;
+}
+
+/* ---------------------------- HEADER ---------------------------- */
+
+
+/* ---------------------------- MAIN ---------------------------- */
+
+/* <!------------------------------------------- ÚVOD -------------------------------------------> */
+
+/* <!------------------------------------------- O NÁS -------------------------------------------> */
+
+.prvni_sloupec
+{
+    width: 50%;
+    font-size: 24px;
+    font-family: serif;
+}
+
+.druhy_sloupec
+{
+    width: 50%;
+    font-size: 24px;
+    font-family: serif;
+}
+
+.zaver_o_nas
+{
+    text-align: center;
+    margin-top: 30px;
+    font-size: 24px;
+    font-family: serif;
+}
+
+/* <!------------------------------------------- LISTNÁČE -------------------------------------------> */
+
+.flex
+{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+}
+.obrazky
+{
+    justify-content: center;
+    display: flex;
+}
+
+.sekce_tavolnik img:not(.info img)
+{
+    width: 40%;
+    margin: 10px 10px 10px 0;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_ptaci_zob img:not(.info img)
+{
+    width: 40%;
+    margin: 10px 10px 10px 0;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_orechoplodec img:not(.info img)
+{
+    width: 45%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.sekce_skalnik img:not(.info img)
+{
+    width: 40%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_tavola img:not(.info img)
+{
+    width: 40%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_svida img:not(.info img)
+{
+    width: 40%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_lipa_srdcita img:not(.info img)
+{
+    width: 40%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_berberis img:not(.info img)
+{
+    width: 40%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_vrba img:not(.info img)
+{
+    width: 40%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_acer1 img:not(.info img)
+{
+    width: 40%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_acer2 img:not(.info img)
+{
+    width: 40%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_acer2
+{
+    width: 50%;
+    margin: 0 auto;
+}
+
+.sekce_tavolnik img:hover,.sekce_ptaci_zob img:hover, .sekce_orechoplodec img:hover, .sekce_skalnik img:hover, .sekce_tavola img:hover, .sekce_svida img:hover, .sekce_lipa_srdcita img:hover, .sekce_berberis img:hover, .sekce_vrba img:hover, .sekce_acer1 img:hover, .sekce_acer2 img:hover
+{
+    transform: scale(1.4);
+}
+
+.sekce_tavolnik,.sekce_ptaci_zob, .sekce_orechoplodec, .sekce_skalnik, .sekce_tavola, .sekce_svida, .sekce_lipa_srdcita, .sekce_berberis, .sekce_vrba, .sekce_acer1, .sekce_acer2
+{
+    margin-top: 50px;
+    width: 50%;
+}
+
+
+/* <!------------------------------------------- JEHLIČNANY - ZAČÁTEK -------------------------------------------> */
+
+.sekce_thuja_smaragd, .sekce_pinus_chantry, .sekce_pinus_sylvestris, .sekce_chamaecyparis_alumii, .sekce_thuja_bonsai, .sekce_thuja_malonyana, .sekce_picea_conica, .sekce_chamaecyparis_golden_wonder, .sekce_elegantisima_thuja
+{
+    display: flex;
+    width: 50%;
+    margin-bottom: 10%;
+}
+
+
+
+.obrazky_jehlicnany
+{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: auto;
+    align-items: center;
+}
+
+.informace_jehlicnany
+{
+    display: flex;
+    flex-direction: column;
+    width: 100%;  /* Místo procent dejte auto */
+    max-width: 400px; /* Volitelné: aby text nebyl moc dlouhý, pokud ho bude víc */
+    text-align: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+.lat_jmeno_jehlicnany
+{
+    width: 100%;  /* Místo procent dejte auto */
+    max-width: 400px; /* Volitelné: aby text nebyl moc dlouhý, pokud ho bude víc */
+    text-align: center;
+    justify-content: center; 
+    align-items: center;
+}
+
+.podtext_jehlicnany
+{
+    width: 100%;  /* Místo procent dejte auto */
+    max-width: 400px; /* Volitelné: aby text nebyl moc dlouhý, pokud ho bude víc */
+    text-align: center;
+    justify-content: center; 
+    align-items: center;
+}
+
+.tabulka_jehlicnany
+{
+
+}
+
+.sekce_thuja_smaragd .obrazky_jehlicnany img
+{
+    width: 70%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_pinus_chantry .obrazky_jehlicnany img
+{
+    width: 70%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_pinus_sylvestris .obrazky_jehlicnany img
+{
+    width: 70%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_chamaecyparis_alumii .obrazky_jehlicnany img
+{
+    width: 70%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_thuja_bonsai .obrazky_jehlicnany img
+{
+    width: 70%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_thuja_malonyana .obrazky_jehlicnany img
+{
+    width: 70%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_picea_conica .obrazky_jehlicnany img
+{
+    width: 70%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_chamaecyparis_golden_wonder .obrazky_jehlicnany img
+{
+    width: 70%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekcec_elegantisima_thuja .obrazky_jehlicnany img
+{
+    width: 70%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+/* <!------------------------------------------- KONEC - JEHLIČNANY -------------------------------------------> */
+
+/* <!------------------------------------------- SAZENICE -------------------------------------------> */
+
+
+
+.sazenice
+{
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(obrazky/Na_pozadi_otoceny.png);
+    background-size: cover;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding-bottom: 40px;
+}
+
+.sazenice_leva
+{
+    background-color: white;
+    height: 360px;
+    width: 600px;
+    border-radius: 50px;
+    float: left;
+    margin-top: 60px;
+}
+
+.sazenice_prava
+{
+    background-color: white;
+    height: 360px;
+    width: 600px;
+    border-radius: 50px;
+    float: right;
+    margin-top: 60px;
+    flex-shrink: 0;
+}
+
+.sazenice img
+{
+    width: 40%;
+    margin: 5px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+    align-items: center;
+    display: block;
+    margin: 0 auto;
+}
+
+.parametryVyskaCena
+{
+    font-size: 18px;
+    justify-content: center;
+    display: flex;
+    gap: 100px;
+    margin: 10px;
+}
+
+.podtext_sazenice
+{
+    text-align: center;
+    margin: 15px;
+}
+
+
+
+/* <!------------------------------------------- TRVALKY -------------------------------------------> */
+
+.sekce_moud img:not(.info img)
+{
+    width: 40%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_majoranka img:not(.info img)
+{
+    width: 40%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_levandule img:not(.info img)
+{
+    width: 40%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_ostrice img:not(.info img)
+{
+    width: 40%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_kostrava img:not(.info img)
+{
+    width: 40%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_netresk img:not(.info img)
+{
+    width: 40%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_mech img:not(.info img)
+{
+    width: 40%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_duznatka img:not(.info img)
+{
+    width: 40%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_zbehlavec img:not(.info img)
+{
+    width: 40%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+.sekce_kopretina img:not(.info img)
+{
+    width: 40%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    padding: 5px;
+}
+
+/* <!------------------------------------------- VŮNĚ -------------------------------------------> */
+
+.vune
+{
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(obrazky/Na_pozadi.png);
+    background-size: cover;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-size: 18px;
+    padding-bottom: 40px;
+}
+
+.vune_ctverec
+{
+    background-color: white;
+    width: 85%;
+    margin: 0 auto;
+    height: auto;
+    border: 3px solid black;
+    border-radius: 50px;
+}
+
+.vune_ctverec_obrazky
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px; /* mezery mezi obrázky */
+}
+
+.vune_ctverec img
+{
+    max-width: 150px;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+    display: block;
+}
+
+.vune_text
+{
+    margin: 30px;
+    font-size: 18px;
+}
+
+/* <!------------------------------------------- fOTOGALERIE -------------------------------------------> */
+
+.fotogalerie 
+{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(200px, 1fr));
+    gap: 20px;
+    justify-items: center; /* obrázky vždy uprostřed */
+    align-items: center;
+}
+
+.sekce_fotogalerie img 
+{
+    width: 70%;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+}
+
+.sekce_fotogalerie img:hover
+{
+    transform: scale(1.2);
+}
+
+.sekce_fotogalerie p 
+{
+    text-align: center;
+    margin-top: 8px;
+    font-size: 16px;
+}
+
+.rozsireny_text
+{
+    grid-column: span 2; /* TADY je ta magie */
+    text-align: center;
+    font-size: 18px;
+    margin: 10px 0 20px 0;
+}
+
+/* .fotogalerie img:not(.specialni)
+{
+    width: 50%;
+    margin: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+} */
+
+/* .fotogalerie p:not(.fotogalerie_jedna):not(.fotogalerie_dva):not(.fotogalerie_tri)
+{
+    margin: 10px 20px;
+    width: 100%;
+    text-align: center;
+}
+
+.fotogalerie_jedna
+{
+    width: 42%;
+    text-align: center;
+    margin-right: 40px;
+}
+
+.fotogalerie_dva
+{
+    width: 60%;
+    text-align: center;
+}
+
+.fotogalerie_tri
+{
+    width: 42%;
+    padding-left: 10%;
+    text-align: center;
+}
+
+.specialni
+{
+    width: 35%;
+    height: 430px;
+    border-radius: 20px;
+    box-shadow: 2px 3px 5px gray;
+} */
+
+
+/* <!------------------------------------------- KONTAKTY -------------------------------------------> */
+
+.kontakty
+{
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(obrazky/Na_pozadi.png);
+    background-size: cover;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white;
+    font-size: 18px;
+}
+
+.hlavni
+{
+    width: 50%;
+}
+
+.hlavni p:not(.nadpis_kontakt)
+{
+    width: 75%;
+    margin: 0 auto;
+    text-align: left;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+
+.weby
+{
+    width: 50%;
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.weby a
+{
+    display: block;
+    margin: 15px;
+    text-decoration: none;
+    color: white;
+}
+
+
+/* CLEARFIX */
+
+.clearfix:after
+{
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.pixel
+{
+    width: 200px;
+}
+
+.back
+{
+    width: 150px;
+}
